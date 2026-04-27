@@ -1,0 +1,1 @@
+/home/ubuntu/claude-matrix-bridge-heartbeat-manager/SOUL.md
